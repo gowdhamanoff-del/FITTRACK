@@ -1,0 +1,129 @@
+{
+"weightLoss": {
+"bodyweight": {
+"Monday": [
+"Jumping Jacks",
+"Push Up",
+"Squat",
+"Plank"
+],
+"Wednesday": [
+"Burpees",
+"Mountain Climbers",
+"Lunges",
+"Plank"
+],
+"Friday": [
+"Jumping Jacks",
+"Squat",
+"Push Up",
+"Burpees"
+]
+},
+
+```
+"dumbbells": {
+  "Monday": [
+    "Dumbbell Squat",
+    "Shoulder Press",
+    "Dumbbell Curl",
+    "Jump Rope"
+  ],
+  "Wednesday": [
+    "Lunges",
+    "Bent Over Row",
+    "Shoulder Press",
+    "Plank"
+  ],
+  "Friday": [
+    "Goblet Squat",
+    "Dumbbell Curl",
+    "Burpees",
+    "Mountain Climbers"
+  ]
+}
+```
+
+},
+
+"muscleGain": {
+"bodyweight": {
+"Monday": [
+"Push Up",
+"Pull Up",
+"Squat",
+"Plank"
+],
+"Wednesday": [
+"Diamond Push Up",
+"Lunges",
+"Pull Up",
+"Leg Raise"
+],
+"Friday": [
+"Push Up",
+"Squat",
+"Pull Up",
+"Plank"
+]
+},
+
+```
+"gym": {
+  "Monday": [
+    "Bench Press",
+    "Incline Press",
+    "Tricep Pushdown",
+    "Push Up"
+  ],
+
+  "Tuesday": [
+    "Deadlift",
+    "Pull Up",
+    "Barbell Row",
+    "Lat Pulldown"
+  ],
+
+  "Thursday": [
+    "Squat",
+    "Leg Press",
+    "Leg Curl",
+    "Calf Raise"
+  ],
+
+  "Friday": [
+    "Shoulder Press",
+    "Lateral Raise",
+    "Front Raise",
+    "Shrugs"
+  ]
+}
+```
+
+},
+
+"maintenance": {
+"bodyweight": {
+"Monday": [
+"Push Up",
+"Squat",
+"Plank"
+],
+
+```
+  "Wednesday": [
+    "Lunges",
+    "Mountain Climbers",
+    "Plank"
+  ],
+
+  "Friday": [
+    "Push Up",
+    "Squat",
+    "Jumping Jacks"
+  ]
+}
+```
+
+}
+}

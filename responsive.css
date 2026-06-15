@@ -1,0 +1,149 @@
+/* =========================
+TABLETS
+========================= */
+
+@media screen and (max-width: 992px){
+
+```
+.hero{
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+}
+
+.hero-text{
+    width:100%;
+}
+
+.hero-image img{
+    max-width:400px;
+}
+
+.feature-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+```
+
+}
+
+/* =========================
+MOBILE DEVICES
+========================= */
+
+@media screen and (max-width: 768px){
+
+```
+.navbar{
+    flex-direction:column;
+    padding:15px;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.hero{
+    padding:40px 20px;
+}
+
+.hero-text h1{
+    font-size:2rem;
+}
+
+.hero-text p{
+    font-size:0.95rem;
+}
+
+.hero-buttons{
+    flex-direction:column;
+    align-items:center;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-login{
+    width:100%;
+    max-width:250px;
+}
+
+.features,
+.premium,
+.about{
+    padding:50px 20px;
+}
+
+.feature-grid{
+    grid-template-columns:1fr;
+}
+
+.premium-card{
+    width:100%;
+    padding:30px 20px;
+}
+
+.premium-card h1{
+    font-size:2rem;
+}
+```
+
+}
+
+/* =========================
+SMALL MOBILE DEVICES
+========================= */
+
+@media screen and (max-width: 480px){
+
+```
+.logo{
+    font-size:20px;
+}
+
+.hero-text h1{
+    font-size:1.7rem;
+}
+
+.hero-text p{
+    font-size:0.9rem;
+}
+
+.features h2,
+.premium h2,
+.about h2{
+    font-size:1.8rem;
+}
+
+.card{
+    padding:20px;
+}
+
+footer{
+    font-size:14px;
+}
+```
+
+}
+
+/* =========================
+LARGE SCREENS
+========================= */
+
+@media screen and (min-width: 1400px){
+
+```
+.hero{
+    max-width:1400px;
+    margin:auto;
+}
+
+.features,
+.premium,
+.about{
+    max-width:1400px;
+    margin:auto;
+}
+```
+
+}

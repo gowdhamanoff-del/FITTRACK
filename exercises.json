@@ -1,0 +1,122 @@
+[
+{
+"id": 1,
+"name": "Push Up",
+"category": "Chest",
+"equipment": "Bodyweight",
+"difficulty": "Beginner",
+"caloriesPerMinute": 8,
+"sets": 3,
+"reps": 12,
+"rest": 60
+},
+
+{
+"id": 2,
+"name": "Squat",
+"category": "Legs",
+"equipment": "Bodyweight",
+"difficulty": "Beginner",
+"caloriesPerMinute": 7,
+"sets": 3,
+"reps": 15,
+"rest": 60
+},
+
+{
+"id": 3,
+"name": "Plank",
+"category": "Core",
+"equipment": "Bodyweight",
+"difficulty": "Beginner",
+"caloriesPerMinute": 5,
+"sets": 3,
+"reps": 1,
+"duration": "30 sec",
+"rest": 45
+},
+
+{
+"id": 4,
+"name": "Jumping Jacks",
+"category": "Cardio",
+"equipment": "Bodyweight",
+"difficulty": "Beginner",
+"caloriesPerMinute": 10,
+"sets": 3,
+"duration": "45 sec",
+"rest": 30
+},
+
+{
+"id": 5,
+"name": "Dumbbell Curl",
+"category": "Biceps",
+"equipment": "Dumbbells",
+"difficulty": "Intermediate",
+"caloriesPerMinute": 6,
+"sets": 3,
+"reps": 12,
+"rest": 60
+},
+
+{
+"id": 6,
+"name": "Shoulder Press",
+"category": "Shoulders",
+"equipment": "Dumbbells",
+"difficulty": "Intermediate",
+"caloriesPerMinute": 7,
+"sets": 3,
+"reps": 10,
+"rest": 60
+},
+
+{
+"id": 7,
+"name": "Deadlift",
+"category": "Back",
+"equipment": "Gym",
+"difficulty": "Advanced",
+"caloriesPerMinute": 12,
+"sets": 4,
+"reps": 8,
+"rest": 90
+},
+
+{
+"id": 8,
+"name": "Bench Press",
+"category": "Chest",
+"equipment": "Gym",
+"difficulty": "Intermediate",
+"caloriesPerMinute": 10,
+"sets": 4,
+"reps": 10,
+"rest": 90
+},
+
+{
+"id": 9,
+"name": "Pull Up",
+"category": "Back",
+"equipment": "Bodyweight",
+"difficulty": "Intermediate",
+"caloriesPerMinute": 9,
+"sets": 3,
+"reps": 8,
+"rest": 60
+},
+
+{
+"id": 10,
+"name": "Burpees",
+"category": "Cardio",
+"equipment": "Bodyweight",
+"difficulty": "Advanced",
+"caloriesPerMinute": 15,
+"sets": 3,
+"reps": 15,
+"rest": 45
+}
+]
